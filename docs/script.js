@@ -4,7 +4,7 @@ const dataManager = {
 
 const load = async (dataManager) => {
   const request = await fetch(
-    "https://raw.githubusercontent.com/maxday/lambda-perf/main/data/last.json?0.39329721431640174"
+    "https://raw.githubusercontent.com/maxday/lambda-perf/main/data/last.json?0.29192229869174824"
   );
   const json = await request.json();
   dataManager.fetchData = json;
